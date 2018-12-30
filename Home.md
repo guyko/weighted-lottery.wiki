@@ -39,8 +39,8 @@ val lottery = SimpleWeightedLotteryNoRepetitions(weights = weights, hitRatioThre
 
 All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java-performance/jmh.html), with gc profiler enabled.
 
-* _WeightedLotteryWithRepetitionsBenchmark_ - test different implementations of weighted lottery allowing repetitions, with both random and power distributions
-* _WeightedLotteryNoRepetitionsBenchmark_ - test different implementations of weighted lottery without repetitions, with both random and power distributions
+* [WeightedLotteryWithRepetitionsBenchmark](https://github.com/guyko/weighted-lottery/blob/master/WeightedLottery/src/test/java/com/wl/benchmark/WeightedLotteryWithRepetitionsBenchmark.java) - test different implementations of weighted lottery allowing repetitions, with both random and power distributions
+* [WeightedLotteryNoRepetitionsBenchmark](https://github.com/guyko/weighted-lottery/blob/master/WeightedLottery/src/test/java/com/wl/benchmark/WeightedLotteryNoRepetitionsBenchmark.java) - test different implementations of weighted lottery without repetitions, with both random and power distributions
 
 
 The results of the latest benchmark can be found [here](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/guyko/weighted-lottery/master/jmh-result.json)
