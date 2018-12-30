@@ -44,5 +44,3 @@ All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java
 
 
 The results of the latest benchmark can be found [here](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/guyko/weighted-lottery/master/jmh-result.json)
-
-To execute the benchmark yourself - you just need to execute [this](https://github.com/guyko/weighted-lottery/blob/master/WeightedLottery/src/test/java/com/wl/benchmark/WeightedLotteryNoRepetitionsBenchmark.java) main function
