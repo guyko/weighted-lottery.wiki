@@ -4,7 +4,7 @@ Weighted lotteries are used when we need to randomly select k of n items with gi
 * The sample size k is typically much smaller than n
 * The sample can ask for unique items, or allow repetitions
 
-This project offers several weighted lottery implementations written in kotlin or java
+This project offers several weighted lottery implementations written in _Kotlin_ or _Java_
 
 # Usage
 
@@ -71,7 +71,7 @@ The results of the latest benchmark can be found [here](https://jmh.morethan.io/
 
 # How to contribute ?
 
-New implementations are welcome
+New implementations are welcome. we prefer you to use _Kotlin_, but _Java_ is also possible
 
 Your pull request must contain:
 * Short description of your logic
