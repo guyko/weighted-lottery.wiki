@@ -61,7 +61,7 @@ val k = ... // k < weights.size
 # Benchmark
 
 All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java-performance/jmh.html), with gc profiler enabled
-### Use cases:
+### Use cases
 * _'with repetitions'_ vs _'without repetitions'_
 * one sample of k items vs many samples of k items (some implementations may be better when reusing the same weights)
 * random weights vs power distribution _(0.5, 0.25, 0.125, .....)_
@@ -77,7 +77,7 @@ The results of the latest benchmark can be found [here](https://jmh.morethan.io/
 New implementations are welcome. we prefer you to use _Kotlin_, but _Java_ is also possible
 
 Your pull request must contain:
-* Short description of your logic
+* Short description of your logic 
 * Implement _IntLottery_ in _src/main/java/com/wl_
 * Implement either _WeightedLotteryNoRepetitionsTestBase_ or _WeightedLotteryWithRepetitionsTestBase_ in _src/test/java/com/wl_
 * Add a benchmark methods to relevant benchmark use cases in _src/test/java/com/wl/benchmark_
