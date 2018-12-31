@@ -62,9 +62,9 @@ val k = ... // k < weights.size
 
 All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java-performance/jmh.html), with gc profiler enabled
 ## Use cases:
-* _'with repetitions'_, or _'without repetitions'_
-* one sample of k items, or many samples of k items (some implementations may be better when reusing the same weights)
-* using random weights, or power distribution _(0.5, 0.25, 0.125, .....)_
+* _'with repetitions'_ vs _'without repetitions'_
+* one sample of k items vs or many samples of k items (some implementations may be better when reusing the same weights)
+* random weights vs power distribution _(0.5, 0.25, 0.125, .....)_
 
 The results of the latest benchmark can be found [here](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/guyko/weighted-lottery/master/jmh-result.json)
 
