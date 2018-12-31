@@ -60,12 +60,11 @@ val k = ... // k < weights.size
 
 # Benchmark
 
-All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java-performance/jmh.html), with gc profiler enabled, where each method checks a single implementation - with either random distribution of probabilities, or power distribution _(0.5, 0.25, 0.125, .....)_
-
-
-* [WeightedLotteryWithRepetitionsBenchmark](https://github.com/guyko/weighted-lottery/blob/master/WeightedLottery/src/test/java/com/wl/benchmark/WeightedLotteryWithRepetitionsBenchmark.java) - test different implementations of weighted lottery allowing repetitions
-* [WeightedLotteryNoRepetitionsBenchmark](https://github.com/guyko/weighted-lottery/blob/master/WeightedLottery/src/test/java/com/wl/benchmark/WeightedLotteryNoRepetitionsBenchmark.java) - test different implementations of weighted lottery without repetitions
-
+All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java-performance/jmh.html), with gc profiler enabled
+## Use cases:
+* _'with repetitions'_, or _'without repetitions'_
+* one sample of k items, or many samples of k items (some implementations may be better when reusing the same weights)
+* using random weights, or power distribution _(0.5, 0.25, 0.125, .....)_
 
 The results of the latest benchmark can be found [here](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/guyko/weighted-lottery/master/jmh-result.json)
 
@@ -77,6 +76,6 @@ Your pull request must contain:
 * Short description of your logic
 * Implement _IntLottery_ in _src/main/java/com/wl_
 * Implement either _WeightedLotteryNoRepetitionsTestBase_ or _WeightedLotteryWithRepetitionsTestBase_ in _src/test/java/com/wl_
-* Add a benchmark method with your new implementation to _WeightedLotteryNoRepetitionsBenchmark_ or to _WeightedLotteryWithRepetitionsBenchmark_ in _src/test/java/com/wl/benchmark_
+* Add a benchmark methods to relevant benchmark use cases in _src/test/java/com/wl/benchmark_
 
  
