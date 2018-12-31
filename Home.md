@@ -61,7 +61,7 @@ val k = ... // k < weights.size
 # Benchmark
 
 All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java-performance/jmh.html), with gc profiler enabled
-## Use cases:
+### Use cases:
 * _'with repetitions'_ vs _'without repetitions'_
 * one sample of k items vs or many samples of k items (some implementations may be better when reusing the same weights)
 * random weights vs power distribution _(0.5, 0.25, 0.125, .....)_
