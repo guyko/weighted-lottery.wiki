@@ -67,7 +67,8 @@ All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java
 * random weights vs power distribution _(0.5, 0.25, 0.125, .....)_
 
 ### Execution
-Run the main method in [WeightedLotteryBenchmark](https://github.com/guyko/weighted-lottery/blob/master/WeightedLottery/src/test/java/com/wl/benchmark/WeightedLotteryBenchmark.kt). the outcome will be printed to _jmh-result.json_ file
+To execute the benchmarks on your local machine, run the main method in [WeightedLotteryBenchmark](https://github.com/guyko/weighted-lottery/blob/master/WeightedLottery/src/test/java/com/wl/benchmark/WeightedLotteryBenchmark.kt). 
+The outcome will be printed to _jmh-result.json_ file
 
 The results of the latest benchmark can be found [here](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/guyko/weighted-lottery/master/jmh-result.json)
 
