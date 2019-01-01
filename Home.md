@@ -66,9 +66,7 @@ All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java
 * one sample of k items vs many samples of k items (some implementations may be better when reusing the same weights)
 * uniform vs exponential distribution _(0.5, 0.25, 0.125, .....)_ of probabilities
 
-### Execution
-To execute the benchmarks on your local machine, run the main method in [WeightedLotteryBenchmark](https://github.com/guyko/weighted-lottery/blob/master/WeightedLottery/src/test/java/com/wl/benchmark/WeightedLotteryBenchmark.kt). 
-The outcome will be printed to _jmh-result.json_ file
+Read [this](https://github.com/guyko/weighted-lottery/tree/master/WeightedLottery/src/test/java/com/wl/benchmark) to deep dive into how lotteries are benchmarked
 
 The results of the latest benchmark can be found [here](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/guyko/weighted-lottery/master/jmh-result.json)
 
