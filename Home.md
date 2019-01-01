@@ -78,6 +78,6 @@ Your pull request must contain:
 * Short description of your logic 
 * Implement _IntLottery_ in _src/main/java/com/wl_
 * Implement either _WeightedLotteryNoRepetitionsTestBase_ or _WeightedLotteryWithRepetitionsTestBase_ in _src/test/java/com/wl_
-* Add a benchmark methods as described [here](https://github.com/guyko/weighted-lottery/tree/master/WeightedLottery/src/test/java/com/wl/benchmark)
+* Add benchmark methods as described [here](https://github.com/guyko/weighted-lottery/tree/master/WeightedLottery/src/test/java/com/wl/benchmark)
 
  
