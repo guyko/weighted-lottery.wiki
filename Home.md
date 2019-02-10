@@ -49,7 +49,7 @@ _SimpleWeightedLotteryNoRepetitions_ wraps a _SimpleWeightedLottery_ and tries t
 
 ```Kotlin
 val weights = doubleArrayOf(0.15, 0.0, 0.2, 0.0, 0.65)
-val lottery = SimpleWeightedLotteryNoRepetitions(weights = weights, hitRatioThreshold = 0.7)
+val lottery = SimpleWeightedLotteryNoRepetitions(weights)
 val k = ... // k < weights.size
 (0 until k).forEach {
   val index = lottery.draw()
