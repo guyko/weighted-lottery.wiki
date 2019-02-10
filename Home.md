@@ -64,7 +64,7 @@ All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java
 ### Use cases
 * _'with repetitions'_ vs _'without repetitions'_
 * one sample of k items vs many samples of k items (some implementations may be better when reusing the same weights)
-* uniform vs exponential distribution _(0.5, 0.25, 0.125, .....)_ of probabilities
+* uniform vs exponential distribution _(0.9^1, 0.9^2, 0.9^3, .....)_ of probabilities
 
 Follow [benchmark wiki page](https://github.com/guyko/weighted-lottery/tree/master/WeightedLottery/src/test/java/com/wl/benchmark) to further deep dive
 
