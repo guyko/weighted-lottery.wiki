@@ -72,11 +72,11 @@ The results of the latest benchmark can be found [here](https://jmh.morethan.io/
 
 # How to contribute ?
 
-New implementations are welcome. we prefer you to use _Kotlin_, but _Java_ is also possible
+New implementations are welcome. we prefer you to use _Kotlin_, but _Java_ and _Scala_ are also possible
 
 Your pull request must contain:
 * Short description of your logic 
-* Implement _IntLottery_ in _src/main/java/com/wl_
+* Implement _IntLottery_ in _WeightedLottery/src/main/java/com/wl_. (or _WeightedLottery-scala_ if you prefer to use scala) 
 * Implement either _WeightedLotteryNoRepetitionsTestBase_ or _WeightedLotteryWithRepetitionsTestBase_ in _src/test/java/com/wl_
 * Add benchmark methods as described [here](https://github.com/guyko/weighted-lottery/tree/master/WeightedLottery-benchmark/src/test/java/com/wl/benchmark)
 
