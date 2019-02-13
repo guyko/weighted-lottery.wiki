@@ -66,7 +66,7 @@ All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java
 * one sample of k items vs many samples of k items (some implementations may be better when reusing the same weights)
 * uniform vs exponential distribution _(0.9^1, 0.9^2, 0.9^3, .....)_ of probabilities
 
-Follow [benchmark wiki page](https://github.com/guyko/weighted-lottery/tree/master/WeightedLottery/src/test/java/com/wl/benchmark) to further deep dive
+Follow [benchmark wiki page](https://github.com/guyko/weighted-lottery/tree/master/WeightedLottery-benchmark/src/test/java/com/wl/benchmark) to further deep dive
 
 The results of the latest benchmark can be found [here](https://jmh.morethan.io/?source=https://raw.githubusercontent.com/guyko/weighted-lottery/master/jmh-result.json)
 
@@ -78,6 +78,6 @@ Your pull request must contain:
 * Short description of your logic 
 * Implement _IntLottery_ in _src/main/java/com/wl_
 * Implement either _WeightedLotteryNoRepetitionsTestBase_ or _WeightedLotteryWithRepetitionsTestBase_ in _src/test/java/com/wl_
-* Add benchmark methods as described [here](https://github.com/guyko/weighted-lottery/tree/master/WeightedLottery/src/test/java/com/wl/benchmark)
+* Add benchmark methods as described [here](https://github.com/guyko/weighted-lottery/tree/master/WeightedLottery-benchmark/src/test/java/com/wl/benchmark)
 
  
