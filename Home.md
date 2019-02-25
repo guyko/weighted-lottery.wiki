@@ -6,6 +6,8 @@ Weighted lotteries are used when we need to randomly select k of n items with gi
 
 This project offers several weighted lottery implementations written in _Kotlin_ or _Java_
 
+# Usage
+
 ### Maven
 ```xml
 <dependency>
@@ -14,8 +16,6 @@ This project offers several weighted lottery implementations written in _Kotlin_
   <version>1.0</version>
 </dependency>
 ```
-
-# Usage
 
 _IntLottery_ represents the facade for obtaining the next item
 
