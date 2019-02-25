@@ -57,7 +57,7 @@ _TwistedAliasLottery_ delegates draw calls to the _SimpleWeightedLottery_ while 
 
 ## No repetitions
 
-_SimpleWeightedLotteryNoRepetitions_ wraps a _SimpleWeightedLottery_ and tries to minimize number of re-_draws_ by keeping track of the chance to hit the same element twice. In case a threshold is crossed - the internal _SimpleWeightedLottery_ is re-allocated
+_SimpleWeightedLotteryNoRepetitions_ wraps a _SimpleWeightedLottery_ and tries to minimize number of re-_draws_ by keeping track of the chance to hit the same element twice. In case a threshold is crossed - the internal _SimpleWeightedLottery_ is re-allocated. Complexity is hard to analyze as it depends on the type of distribution
 
 ```Kotlin
 val weights = doubleArrayOf(0.15, 0.0, 0.2, 0.0, 0.65)
@@ -68,6 +68,8 @@ val k = ... // k < weights.size
   // do something
 }
 ```
+_SumTreeLottery_ holds a sum tree data structure, with _O(n)_ complexity for preprocessing and _log(n)_ for draw (in oppose to the 'Simple' implementation - no need for any reallocation/preprocessing) 
+
 _ReservoirLottery_ is based on the weighted version of [reservoir sampling algorithm](https://en.wikipedia.org/wiki/Reservoir_sampling), with preprocessing complexity of _O(nk)_, draw complexity of _O(1)_. However, it depends on prior knowledge of _k_ 
 
 ```Kotlin
