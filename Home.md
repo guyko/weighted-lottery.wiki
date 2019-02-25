@@ -40,7 +40,7 @@ val lottery : IntLottery = ...  // some implementation, initialized with the wei
 
 ## Allow repetitions
 
-With _SimpleWeightedLottery_, one can draw as many times as needed - with the complexity of _log(N)_
+With _SimpleWeightedLottery_, one can draw as many times as needed - with the complexity of _log(n)_
 
 ```Kotlin
 val weights = doubleArrayOf(0.15, 0.0, 0.2, 0.0, 0.65)
@@ -51,6 +51,9 @@ val k = ... // no limitation on the value of k
   // do something
 }
 ```
+_AliasLottery_ is based on [alias method sampling algorithm](https://en.wikipedia.org/wiki/Alias_method), with preprocessing complexity of _O(n)_, and draw complexity of _O(1)_ (cost of 2 random calls)
+
+_TwistedAliasLottery_ delegates draw calls to the _SimpleWeightedLottery_ while building an _AliasLottery_ in the background using a different thread. When init is done - it switches the delegated implementation
 
 ## No repetitions
 
@@ -64,7 +67,15 @@ val k = ... // k < weights.size
   val index = lottery.draw()
   // do something
 }
+```
+_ReservoirLottery_ is based on the weighted version of [reservoir sampling algorithm](https://en.wikipedia.org/wiki/Reservoir_sampling), with preprocessing complexity of _O(nk)_, draw complexity of _O(1)_. However, it depends on prior knowledge of _k_ 
 
+```Kotlin
+val weights = doubleArrayOf(0.15, 0.0, 0.2, 0.0, 0.65)
+val lottery = ReservoirLottery(weights, k = 2)
+val first = lottery.draw()
+val second = lottery.draw()
+lottery.draw() // NoSuchElementException
 ```
 
 # Benchmark
