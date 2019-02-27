@@ -85,7 +85,7 @@ lottery.draw() // NoSuchElementException
 All implementations are benchmarked using [jmh](http://tutorials.jenkov.com/java-performance/jmh.html), with gc profiler enabled
 ### Use cases
 * _'with repetitions'_ vs _'without repetitions'_
-* measure _preprocessing_ phase, _draw_ phase or both together
+* When measuring, we may care about _preprocessing_ phase, _draw_ phase in other cases and sometimes both together
 * one sample of k items vs many samples of k items (some implementations may be better when reusing the same weights)
 * uniform vs exponential distribution _(0.9^1, 0.9^2, 0.9^3, .....)_ of probabilities
 
